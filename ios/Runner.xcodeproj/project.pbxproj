@@ -1,0 +1,1205 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1498D2341E8E89220040F4C2 /* GeneratedPluginRegistrant.m in Sources */ = {isa = PBXBuildFile; fileRef = 1498D2331E8E89220040F4C2 /* GeneratedPluginRegistrant.m */; };
+		331C808B294A63AB00263BE5 /* RunnerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 331C807B294A618700263BE5 /* RunnerTests.swift */; };
+		3B3967161E833CAA004F5970 /* AppFrameworkInfo.plist in Resources */ = {isa = PBXBuildFile; fileRef = 3B3967151E833CAA004F5970 /* AppFrameworkInfo.plist */; };
+		66554FC2A41C9ED6D227BFC0 /* Pods_RunnerTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 957399AFA341393331C6D5A9 /* Pods_RunnerTests.framework */; };
+		74858FAF1ED2DC5600515810 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74858FAE1ED2DC5600515810 /* AppDelegate.swift */; };
+		97C146FC1CF9000F007C117D /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 97C146FA1CF9000F007C117D /* Main.storyboard */; };
+		97C146FE1CF9000F007C117D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 97C146FD1CF9000F007C117D /* Assets.xcassets */; };
+		97C147011CF9000F007C117D /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 97C146FF1CF9000F007C117D /* LaunchScreen.storyboard */; };
+		A44A2699A3BCD1A5F2221D5E /* Pods_Runner.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 73A1A7D045D0C013DC70D4CF /* Pods_Runner.framework */; };
+		CB0174802EC3103300949A00 /* TuyaCollectionPointService.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB01747F2EC3103300949A00 /* TuyaCollectionPointService.swift */; };
+		CB0174822EC3718600949A00 /* TuyaDpValueService.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB0174812EC3718600949A00 /* TuyaDpValueService.swift */; };
+		CB01CD7C2E44836E00151589 /* NotificationsHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB01CD7B2E44836E00151589 /* NotificationsHandler.swift */; };
+		CB01CD812E4483A200151589 /* TuyaNotificationsService.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB01CD802E4483A200151589 /* TuyaNotificationsService.swift */; };
+		CB0A8C7C2E1FB7DE0032C5C3 /* TuyaDeviceInfoHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB0A8C7B2E1FB7DE0032C5C3 /* TuyaDeviceInfoHandler.swift */; };
+		CB0A8C7E2E1FB7F10032C5C3 /* TuyaDeviceInfoService.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB0A8C7D2E1FB7F10032C5C3 /* TuyaDeviceInfoService.swift */; };
+		CB1EE84B2EAB329D00113C85 /* TuyaVideoControlService.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB1EE84A2EAB329D00113C85 /* TuyaVideoControlService.swift */; };
+		CB1EE8592EAB76E600113C85 /* TuyaMultiCameraView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB1EE8582EAB76E600113C85 /* TuyaMultiCameraView.swift */; };
+		CB2C50D02E0A99FE00468EA2 /* TuyaPtzHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB2C50CF2E0A99FE00468EA2 /* TuyaPtzHandler.swift */; };
+		CB2E8C2B2E8D1F8000F8D2AE /* PushManagementHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB2E8C2A2E8D1F7800F8D2AE /* PushManagementHandler.swift */; };
+		CB2E8C2D2E8D1F9E00F8D2AE /* PushManagementService.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB2E8C2C2E8D1F9400F8D2AE /* PushManagementService.swift */; };
+		CB360FFA2ED020EE00548F96 /* WiFiService.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB360FF92ED020EE00548F96 /* WiFiService.swift */; };
+		CB360FFC2ED0216C00548F96 /* WiFiHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB360FFB2ED0216C00548F96 /* WiFiHandler.swift */; };
+		CB3988932E0E51BF00E91A85 /* TuyaVideoControlHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB3988922E0E51BF00E91A85 /* TuyaVideoControlHandler.swift */; };
+		CB5F24A52F013715002B0A16 /* TuyaMultiCameraPlugin.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB5F24A42F013714002B0A16 /* TuyaMultiCameraPlugin.swift */; };
+		CB5F24AD2F013EEC002B0A16 /* TuyaCameraInstance.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB5F24AC2F013EEC002B0A16 /* TuyaCameraInstance.swift */; };
+		CB5F24AF2F013EF0002B0A16 /* TuyaMultiCameraManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB5F24AE2F013EF0002B0A16 /* TuyaMultiCameraManager.swift */; };
+		CB624CA62E9FA77E0069D1B9 /* TuyaTimelineViewFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB624CA52E9FA77D0069D1B9 /* TuyaTimelineViewFactory.swift */; };
+		CB6F82772E7BA0DF008A9D0B /* ImageDecryptService.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB6F82762E7BA0DD008A9D0B /* ImageDecryptService.swift */; };
+		CB6F827B2E7BFF99008A9D0B /* EncryptedImageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB6F827A2E7BFF99008A9D0B /* EncryptedImageView.swift */; };
+		CB7F61E32E852BA400E36845 /* TuyaCloudStorageService.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB7F61E22E852BA400E36845 /* TuyaCloudStorageService.swift */; };
+		CB7F61E92E852F2100E36845 /* TuyaCloudStorageHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB7F61E82E852F1F00E36845 /* TuyaCloudStorageHandler.swift */; };
+		CB8D329A2EDDE3D0000D084B /* TuyaMallHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB8D32992EDDE3D0000D084B /* TuyaMallHandler.swift */; };
+		CB91E3382EAC62EF00566AEB /* TuyaMultiCameraFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB91E3372EAC62EE00566AEB /* TuyaMultiCameraFactory.swift */; };
+		CB9D29E52E67F1A4009EBF07 /* TuyaAlertMessageHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB9D29E42E67F1A4009EBF07 /* TuyaAlertMessageHandler.swift */; };
+		CB9D29E82E67F1D4009EBF07 /* TuyaAlertMessageService.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB9D29E72E67F1D4009EBF07 /* TuyaAlertMessageService.swift */; };
+		CBA698382E0108DE003E5401 /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = CBA698302E0108DE003E5401 /* README.md */; };
+		CBA698592E010E06003E5401 /* TuyaAuthHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = CBA698492E010E06003E5401 /* TuyaAuthHandler.swift */; };
+		CBA6985A2E010E06003E5401 /* TuyaAuthService.swift in Sources */ = {isa = PBXBuildFile; fileRef = CBA6984F2E010E06003E5401 /* TuyaAuthService.swift */; };
+		CBA6985B2E010E06003E5401 /* TuyaHomeHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = CBA6984B2E010E06003E5401 /* TuyaHomeHandler.swift */; };
+		CBA6985C2E010E06003E5401 /* TuyaHomeService.swift in Sources */ = {isa = PBXBuildFile; fileRef = CBA698532E010E06003E5401 /* TuyaHomeService.swift */; };
+		CBA6985D2E010E06003E5401 /* TuyaUserService.swift in Sources */ = {isa = PBXBuildFile; fileRef = CBA698552E010E06003E5401 /* TuyaUserService.swift */; };
+		CBA6985E2E010E06003E5401 /* TuyaErrorHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = CBA698442E010E06003E5401 /* TuyaErrorHandler.swift */; };
+		CBA6985F2E010E06003E5401 /* TuyaDevicePairingHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = CBA6984A2E010E06003E5401 /* TuyaDevicePairingHandler.swift */; };
+		CBA698602E010E06003E5401 /* TuyaError.swift in Sources */ = {isa = PBXBuildFile; fileRef = CBA698422E010E06003E5401 /* TuyaError.swift */; };
+		CBA698612E010E06003E5401 /* TuyaDeviceService.swift in Sources */ = {isa = PBXBuildFile; fileRef = CBA698512E010E06003E5401 /* TuyaDeviceService.swift */; };
+		CBA698622E010E06003E5401 /* TuyaServiceExtensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = CBA698472E010E06003E5401 /* TuyaServiceExtensions.swift */; };
+		CBA698632E010E06003E5401 /* TuyaUserProfileHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = CBA6984C2E010E06003E5401 /* TuyaUserProfileHandler.swift */; };
+		CBAAB2CE2E7D197E002D7806 /* TuyaDeviceSharingUIHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = CBAAB2CD2E7D197D002D7806 /* TuyaDeviceSharingUIHandler.swift */; };
+		CBB3E4872E0BF73500E5AF56 /* TuyaBluetoothHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = CBB3E4862E0BF73500E5AF56 /* TuyaBluetoothHandler.swift */; };
+		CBBBC7402EE9657800998E44 /* TuyaCloudPlaybackHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = CBBBC73F2EE9657800998E44 /* TuyaCloudPlaybackHandler.swift */; };
+		CBBBC7432EE9659100998E44 /* TuyaCloudPlaybackService.swift in Sources */ = {isa = PBXBuildFile; fileRef = CBBBC7422EE9659100998E44 /* TuyaCloudPlaybackService.swift */; };
+		CBBBC7452EE965A100998E44 /* TuyaCloudPlaybackViewFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = CBBBC7442EE965A100998E44 /* TuyaCloudPlaybackViewFactory.swift */; };
+		CBDE17622E03F01B00C5BF8B /* TuyaCameraHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = CBDE17612E03F01A00C5BF8B /* TuyaCameraHandler.swift */; };
+		CBDF19972EFE279100FD3B1D /* TuyaSmartDevice+WirelessAwake.swift in Sources */ = {isa = PBXBuildFile; fileRef = CBDF19962EFE279100FD3B1D /* TuyaSmartDevice+WirelessAwake.swift */; };
+		CBDF19992EFE2B6D00FD3B1D /* TuyaCameraConnectionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = CBDF19982EFE2B6D00FD3B1D /* TuyaCameraConnectionService.swift */; };
+		CBDF5FEE2E8A29D500542501 /* TuyaSmartSceneHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = CBDF5FED2E8A29D400542501 /* TuyaSmartSceneHandler.swift */; };
+		CBDF5FF12E8A6A0400542501 /* thing_custom_config.json in Resources */ = {isa = PBXBuildFile; fileRef = CBDF5FEF2E8A5A9600542501 /* thing_custom_config.json */; };
+		CBE327472E12291D00857646 /* TuyaPlaybackHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = CBE327462E12290E00857646 /* TuyaPlaybackHandler.swift */; };
+		CBE3274A2E122A1D00857646 /* TuyaPlaybackService.swift in Sources */ = {isa = PBXBuildFile; fileRef = CBE327492E122A1D00857646 /* TuyaPlaybackService.swift */; };
+		CBE3275B2E12660900857646 /* TuyaPlaybackViewFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = CBE327592E12660900857646 /* TuyaPlaybackViewFactory.swift */; };
+		CBE3275C2E12660900857646 /* CameraVideoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CBE327582E12660900857646 /* CameraVideoView.swift */; };
+		CBE3276A2E13A1A100857646 /* TuyaPlaybackCameraManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = CBE327692E13A1A100857646 /* TuyaPlaybackCameraManager.swift */; };
+		CBE3276C2E13A1B300857646 /* TuyaPlaybackStateManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = CBE3276B2E13A1B300857646 /* TuyaPlaybackStateManager.swift */; };
+		CBE9FA272E1623F800734A0A /* TuyaPtzService.swift in Sources */ = {isa = PBXBuildFile; fileRef = CBE9FA252E1623F800734A0A /* TuyaPtzService.swift */; };
+		CBFB49552E802A3B008B04AF /* DeviceShareLinkHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = CBFB49542E802A3B008B04AF /* DeviceShareLinkHandler.swift */; };
+		CBFFC1E52EDDCE8E000222D0 /* ThingMallManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = CBFFC1E42EDDCE8E000222D0 /* ThingMallManager.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		331C8085294A63A400263BE5 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 97C146E61CF9000F007C117D /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 97C146ED1CF9000F007C117D;
+			remoteInfo = Runner;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		9705A1C41CF9048500538489 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CBDF5FF02E8A5EFD00542501 /* CopyFiles */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 12;
+			dstPath = "";
+			dstSubfolderSpec = 7;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		1319F012A5596263344195EF /* Pods-Runner.profile.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Runner.profile.xcconfig"; path = "Target Support Files/Pods-Runner/Pods-Runner.profile.xcconfig"; sourceTree = "<group>"; };
+		1498D2321E8E86230040F4C2 /* GeneratedPluginRegistrant.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = GeneratedPluginRegistrant.h; sourceTree = "<group>"; };
+		1498D2331E8E89220040F4C2 /* GeneratedPluginRegistrant.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = GeneratedPluginRegistrant.m; sourceTree = "<group>"; };
+		22D6349B4E474254D916E30C /* Pods-RunnerTests.profile.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-RunnerTests.profile.xcconfig"; path = "Target Support Files/Pods-RunnerTests/Pods-RunnerTests.profile.xcconfig"; sourceTree = "<group>"; };
+		331C807B294A618700263BE5 /* RunnerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RunnerTests.swift; sourceTree = "<group>"; };
+		331C8081294A63A400263BE5 /* RunnerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RunnerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		38F60A4DBFF6676679B84C14 /* Pods-Runner.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Runner.debug.xcconfig"; path = "Target Support Files/Pods-Runner/Pods-Runner.debug.xcconfig"; sourceTree = "<group>"; };
+		3B3967151E833CAA004F5970 /* AppFrameworkInfo.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = AppFrameworkInfo.plist; path = Flutter/AppFrameworkInfo.plist; sourceTree = "<group>"; };
+		414CB2FABE385D0F170349F3 /* Pods-RunnerTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-RunnerTests.debug.xcconfig"; path = "Target Support Files/Pods-RunnerTests/Pods-RunnerTests.debug.xcconfig"; sourceTree = "<group>"; };
+		61FFE3E7D063065580CCBBE8 /* Pods-RunnerTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-RunnerTests.release.xcconfig"; path = "Target Support Files/Pods-RunnerTests/Pods-RunnerTests.release.xcconfig"; sourceTree = "<group>"; };
+		73A1A7D045D0C013DC70D4CF /* Pods_Runner.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Runner.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		74858FAD1ED2DC5600515810 /* Runner-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "Runner-Bridging-Header.h"; sourceTree = "<group>"; };
+		74858FAE1ED2DC5600515810 /* AppDelegate.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		7AFA3C8E1D35360C0083082E /* Release.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; name = Release.xcconfig; path = Flutter/Release.xcconfig; sourceTree = "<group>"; };
+		957399AFA341393331C6D5A9 /* Pods_RunnerTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_RunnerTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		9740EEB21CF90195004384FC /* Debug.xcconfig */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xcconfig; name = Debug.xcconfig; path = Flutter/Debug.xcconfig; sourceTree = "<group>"; };
+		9740EEB31CF90195004384FC /* Generated.xcconfig */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xcconfig; name = Generated.xcconfig; path = Flutter/Generated.xcconfig; sourceTree = "<group>"; };
+		97C146EE1CF9000F007C117D /* Runner.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Runner.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		97C146FB1CF9000F007C117D /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		97C146FD1CF9000F007C117D /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		97C147001CF9000F007C117D /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		97C147021CF9000F007C117D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		CB01747F2EC3103300949A00 /* TuyaCollectionPointService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TuyaCollectionPointService.swift; sourceTree = "<group>"; };
+		CB0174812EC3718600949A00 /* TuyaDpValueService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TuyaDpValueService.swift; sourceTree = "<group>"; };
+		CB01CD7B2E44836E00151589 /* NotificationsHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationsHandler.swift; sourceTree = "<group>"; };
+		CB01CD802E4483A200151589 /* TuyaNotificationsService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TuyaNotificationsService.swift; sourceTree = "<group>"; };
+		CB0A8C7B2E1FB7DE0032C5C3 /* TuyaDeviceInfoHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TuyaDeviceInfoHandler.swift; sourceTree = "<group>"; };
+		CB0A8C7D2E1FB7F10032C5C3 /* TuyaDeviceInfoService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TuyaDeviceInfoService.swift; sourceTree = "<group>"; };
+		CB1EE84A2EAB329D00113C85 /* TuyaVideoControlService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TuyaVideoControlService.swift; sourceTree = "<group>"; };
+		CB1EE8582EAB76E600113C85 /* TuyaMultiCameraView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TuyaMultiCameraView.swift; sourceTree = "<group>"; };
+		CB2C50CF2E0A99FE00468EA2 /* TuyaPtzHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TuyaPtzHandler.swift; sourceTree = "<group>"; };
+		CB2E8C2A2E8D1F7800F8D2AE /* PushManagementHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PushManagementHandler.swift; sourceTree = "<group>"; };
+		CB2E8C2C2E8D1F9400F8D2AE /* PushManagementService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PushManagementService.swift; sourceTree = "<group>"; };
+		CB3204C12DF6D73E00C4E0E5 /* Runner.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Runner.entitlements; sourceTree = "<group>"; };
+		CB360FF92ED020EE00548F96 /* WiFiService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WiFiService.swift; sourceTree = "<group>"; };
+		CB360FFB2ED0216C00548F96 /* WiFiHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WiFiHandler.swift; sourceTree = "<group>"; };
+		CB3988922E0E51BF00E91A85 /* TuyaVideoControlHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TuyaVideoControlHandler.swift; sourceTree = "<group>"; };
+		CB5F24A42F013714002B0A16 /* TuyaMultiCameraPlugin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TuyaMultiCameraPlugin.swift; sourceTree = "<group>"; };
+		CB5F24AC2F013EEC002B0A16 /* TuyaCameraInstance.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TuyaCameraInstance.swift; sourceTree = "<group>"; };
+		CB5F24AE2F013EF0002B0A16 /* TuyaMultiCameraManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TuyaMultiCameraManager.swift; sourceTree = "<group>"; };
+		CB624CA52E9FA77D0069D1B9 /* TuyaTimelineViewFactory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TuyaTimelineViewFactory.swift; sourceTree = "<group>"; };
+		CB6F82762E7BA0DD008A9D0B /* ImageDecryptService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageDecryptService.swift; sourceTree = "<group>"; };
+		CB6F827A2E7BFF99008A9D0B /* EncryptedImageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EncryptedImageView.swift; sourceTree = "<group>"; };
+		CB7F61E22E852BA400E36845 /* TuyaCloudStorageService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TuyaCloudStorageService.swift; sourceTree = "<group>"; };
+		CB7F61E82E852F1F00E36845 /* TuyaCloudStorageHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TuyaCloudStorageHandler.swift; sourceTree = "<group>"; };
+		CB8D32992EDDE3D0000D084B /* TuyaMallHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TuyaMallHandler.swift; sourceTree = "<group>"; };
+		CB91E3372EAC62EE00566AEB /* TuyaMultiCameraFactory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TuyaMultiCameraFactory.swift; sourceTree = "<group>"; };
+		CB9D29E42E67F1A4009EBF07 /* TuyaAlertMessageHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TuyaAlertMessageHandler.swift; sourceTree = "<group>"; };
+		CB9D29E72E67F1D4009EBF07 /* TuyaAlertMessageService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TuyaAlertMessageService.swift; sourceTree = "<group>"; };
+		CBA698302E0108DE003E5401 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		CBA698422E010E06003E5401 /* TuyaError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TuyaError.swift; sourceTree = "<group>"; };
+		CBA698442E010E06003E5401 /* TuyaErrorHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TuyaErrorHandler.swift; sourceTree = "<group>"; };
+		CBA698472E010E06003E5401 /* TuyaServiceExtensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TuyaServiceExtensions.swift; sourceTree = "<group>"; };
+		CBA698492E010E06003E5401 /* TuyaAuthHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TuyaAuthHandler.swift; sourceTree = "<group>"; };
+		CBA6984A2E010E06003E5401 /* TuyaDevicePairingHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TuyaDevicePairingHandler.swift; sourceTree = "<group>"; };
+		CBA6984B2E010E06003E5401 /* TuyaHomeHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TuyaHomeHandler.swift; sourceTree = "<group>"; };
+		CBA6984C2E010E06003E5401 /* TuyaUserProfileHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TuyaUserProfileHandler.swift; sourceTree = "<group>"; };
+		CBA6984F2E010E06003E5401 /* TuyaAuthService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TuyaAuthService.swift; sourceTree = "<group>"; };
+		CBA698512E010E06003E5401 /* TuyaDeviceService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TuyaDeviceService.swift; sourceTree = "<group>"; };
+		CBA698532E010E06003E5401 /* TuyaHomeService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TuyaHomeService.swift; sourceTree = "<group>"; };
+		CBA698552E010E06003E5401 /* TuyaUserService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TuyaUserService.swift; sourceTree = "<group>"; };
+		CBAAB2CD2E7D197D002D7806 /* TuyaDeviceSharingUIHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TuyaDeviceSharingUIHandler.swift; sourceTree = "<group>"; };
+		CBB3E4862E0BF73500E5AF56 /* TuyaBluetoothHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TuyaBluetoothHandler.swift; sourceTree = "<group>"; };
+		CBBBC73F2EE9657800998E44 /* TuyaCloudPlaybackHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TuyaCloudPlaybackHandler.swift; sourceTree = "<group>"; };
+		CBBBC7422EE9659100998E44 /* TuyaCloudPlaybackService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TuyaCloudPlaybackService.swift; sourceTree = "<group>"; };
+		CBBBC7442EE965A100998E44 /* TuyaCloudPlaybackViewFactory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TuyaCloudPlaybackViewFactory.swift; sourceTree = "<group>"; };
+		CBDE17612E03F01A00C5BF8B /* TuyaCameraHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TuyaCameraHandler.swift; sourceTree = "<group>"; };
+		CBDF19962EFE279100FD3B1D /* TuyaSmartDevice+WirelessAwake.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TuyaSmartDevice+WirelessAwake.swift"; sourceTree = "<group>"; };
+		CBDF19982EFE2B6D00FD3B1D /* TuyaCameraConnectionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TuyaCameraConnectionService.swift; sourceTree = "<group>"; };
+		CBDF5FED2E8A29D400542501 /* TuyaSmartSceneHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TuyaSmartSceneHandler.swift; sourceTree = "<group>"; };
+		CBDF5FEF2E8A5A9600542501 /* thing_custom_config.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = thing_custom_config.json; sourceTree = "<group>"; };
+		CBE327462E12290E00857646 /* TuyaPlaybackHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TuyaPlaybackHandler.swift; sourceTree = "<group>"; };
+		CBE327492E122A1D00857646 /* TuyaPlaybackService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TuyaPlaybackService.swift; sourceTree = "<group>"; };
+		CBE327582E12660900857646 /* CameraVideoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraVideoView.swift; sourceTree = "<group>"; };
+		CBE327592E12660900857646 /* TuyaPlaybackViewFactory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TuyaPlaybackViewFactory.swift; sourceTree = "<group>"; };
+		CBE327692E13A1A100857646 /* TuyaPlaybackCameraManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TuyaPlaybackCameraManager.swift; sourceTree = "<group>"; };
+		CBE3276B2E13A1B300857646 /* TuyaPlaybackStateManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TuyaPlaybackStateManager.swift; sourceTree = "<group>"; };
+		CBE9FA252E1623F800734A0A /* TuyaPtzService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TuyaPtzService.swift; sourceTree = "<group>"; };
+		CBFB49542E802A3B008B04AF /* DeviceShareLinkHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceShareLinkHandler.swift; sourceTree = "<group>"; };
+		CBFFC1E42EDDCE8E000222D0 /* ThingMallManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThingMallManager.swift; sourceTree = "<group>"; };
+		CF0AB8E43E85F1D6C9299AC2 /* Pods-Runner.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Runner.release.xcconfig"; path = "Target Support Files/Pods-Runner/Pods-Runner.release.xcconfig"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		8EFB9517A77D456105772875 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				66554FC2A41C9ED6D227BFC0 /* Pods_RunnerTests.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		97C146EB1CF9000F007C117D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A44A2699A3BCD1A5F2221D5E /* Pods_Runner.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		331C8082294A63A400263BE5 /* RunnerTests */ = {
+			isa = PBXGroup;
+			children = (
+				331C807B294A618700263BE5 /* RunnerTests.swift */,
+			);
+			path = RunnerTests;
+			sourceTree = "<group>";
+		};
+		88B8797E1D90DA5242D8CA0A /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				73A1A7D045D0C013DC70D4CF /* Pods_Runner.framework */,
+				957399AFA341393331C6D5A9 /* Pods_RunnerTests.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		9740EEB11CF90186004384FC /* Flutter */ = {
+			isa = PBXGroup;
+			children = (
+				3B3967151E833CAA004F5970 /* AppFrameworkInfo.plist */,
+				9740EEB21CF90195004384FC /* Debug.xcconfig */,
+				7AFA3C8E1D35360C0083082E /* Release.xcconfig */,
+				9740EEB31CF90195004384FC /* Generated.xcconfig */,
+			);
+			name = Flutter;
+			sourceTree = "<group>";
+		};
+		97C146E51CF9000F007C117D = {
+			isa = PBXGroup;
+			children = (
+				9740EEB11CF90186004384FC /* Flutter */,
+				97C146F01CF9000F007C117D /* Runner */,
+				97C146EF1CF9000F007C117D /* Products */,
+				331C8082294A63A400263BE5 /* RunnerTests */,
+				B4848609510FAA42DA905921 /* Pods */,
+				CBDF5FEF2E8A5A9600542501 /* thing_custom_config.json */,
+				88B8797E1D90DA5242D8CA0A /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		97C146EF1CF9000F007C117D /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				97C146EE1CF9000F007C117D /* Runner.app */,
+				331C8081294A63A400263BE5 /* RunnerTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		97C146F01CF9000F007C117D /* Runner */ = {
+			isa = PBXGroup;
+			children = (
+				CB3204C12DF6D73E00C4E0E5 /* Runner.entitlements */,
+				97C146FA1CF9000F007C117D /* Main.storyboard */,
+				97C146FD1CF9000F007C117D /* Assets.xcassets */,
+				97C146FF1CF9000F007C117D /* LaunchScreen.storyboard */,
+				97C147021CF9000F007C117D /* Info.plist */,
+				1498D2321E8E86230040F4C2 /* GeneratedPluginRegistrant.h */,
+				1498D2331E8E89220040F4C2 /* GeneratedPluginRegistrant.m */,
+				74858FAE1ED2DC5600515810 /* AppDelegate.swift */,
+				74858FAD1ED2DC5600515810 /* Runner-Bridging-Header.h */,
+				CB0427E32DF68F4800DB39B2 /* Tuya */,
+			);
+			path = Runner;
+			sourceTree = "<group>";
+		};
+		B4848609510FAA42DA905921 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				38F60A4DBFF6676679B84C14 /* Pods-Runner.debug.xcconfig */,
+				CF0AB8E43E85F1D6C9299AC2 /* Pods-Runner.release.xcconfig */,
+				1319F012A5596263344195EF /* Pods-Runner.profile.xcconfig */,
+				414CB2FABE385D0F170349F3 /* Pods-RunnerTests.debug.xcconfig */,
+				61FFE3E7D063065580CCBBE8 /* Pods-RunnerTests.release.xcconfig */,
+				22D6349B4E474254D916E30C /* Pods-RunnerTests.profile.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		CB01CD7F2E44839400151589 /* Notifications */ = {
+			isa = PBXGroup;
+			children = (
+				CB01CD802E4483A200151589 /* TuyaNotificationsService.swift */,
+			);
+			path = Notifications;
+			sourceTree = "<group>";
+		};
+		CB0427E32DF68F4800DB39B2 /* Tuya */ = {
+			isa = PBXGroup;
+			children = (
+				CBAAB2CF2E7D36CB002D7806 /* BizUI */,
+				CBA698462E010E06003E5401 /* Core */,
+				CBA698482E010E06003E5401 /* Extensions */,
+				CBA6984D2E010E06003E5401 /* Handlers */,
+				CBA698572E010E06003E5401 /* Services */,
+				CBA698302E0108DE003E5401 /* README.md */,
+				CBE3275A2E12660900857646 /* Views */,
+			);
+			path = Tuya;
+			sourceTree = "<group>";
+		};
+		CB360FF82ED020E500548F96 /* Wifi */ = {
+			isa = PBXGroup;
+			children = (
+				CB360FF92ED020EE00548F96 /* WiFiService.swift */,
+			);
+			path = Wifi;
+			sourceTree = "<group>";
+		};
+		CB9D29E62E67F1C3009EBF07 /* AlertMessage */ = {
+			isa = PBXGroup;
+			children = (
+				CB2E8C2C2E8D1F9400F8D2AE /* PushManagementService.swift */,
+				CB6F82762E7BA0DD008A9D0B /* ImageDecryptService.swift */,
+				CB9D29E72E67F1D4009EBF07 /* TuyaAlertMessageService.swift */,
+			);
+			path = AlertMessage;
+			sourceTree = "<group>";
+		};
+		CBA698432E010E06003E5401 /* Errors */ = {
+			isa = PBXGroup;
+			children = (
+				CBA698422E010E06003E5401 /* TuyaError.swift */,
+			);
+			path = Errors;
+			sourceTree = "<group>";
+		};
+		CBA698452E010E06003E5401 /* Utils */ = {
+			isa = PBXGroup;
+			children = (
+				CBDF19982EFE2B6D00FD3B1D /* TuyaCameraConnectionService.swift */,
+				CBA698442E010E06003E5401 /* TuyaErrorHandler.swift */,
+			);
+			path = Utils;
+			sourceTree = "<group>";
+		};
+		CBA698462E010E06003E5401 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				CBA698432E010E06003E5401 /* Errors */,
+				CBA698452E010E06003E5401 /* Utils */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		CBA698482E010E06003E5401 /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				CB5F24A42F013714002B0A16 /* TuyaMultiCameraPlugin.swift */,
+				CBDF19962EFE279100FD3B1D /* TuyaSmartDevice+WirelessAwake.swift */,
+				CBA698472E010E06003E5401 /* TuyaServiceExtensions.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		CBA6984D2E010E06003E5401 /* Handlers */ = {
+			isa = PBXGroup;
+			children = (
+				CB8D32992EDDE3D0000D084B /* TuyaMallHandler.swift */,
+				CB2E8C2A2E8D1F7800F8D2AE /* PushManagementHandler.swift */,
+				CBDF5FED2E8A29D400542501 /* TuyaSmartSceneHandler.swift */,
+				CB7F61E82E852F1F00E36845 /* TuyaCloudStorageHandler.swift */,
+				CBE327462E12290E00857646 /* TuyaPlaybackHandler.swift */,
+				CBDE17612E03F01A00C5BF8B /* TuyaCameraHandler.swift */,
+				CBA698492E010E06003E5401 /* TuyaAuthHandler.swift */,
+				CBA6984A2E010E06003E5401 /* TuyaDevicePairingHandler.swift */,
+				CBA6984B2E010E06003E5401 /* TuyaHomeHandler.swift */,
+				CBBBC73F2EE9657800998E44 /* TuyaCloudPlaybackHandler.swift */,
+				CBA6984C2E010E06003E5401 /* TuyaUserProfileHandler.swift */,
+				CB2C50CF2E0A99FE00468EA2 /* TuyaPtzHandler.swift */,
+				CBB3E4862E0BF73500E5AF56 /* TuyaBluetoothHandler.swift */,
+				CB3988922E0E51BF00E91A85 /* TuyaVideoControlHandler.swift */,
+				CB0A8C7B2E1FB7DE0032C5C3 /* TuyaDeviceInfoHandler.swift */,
+				CB01CD7B2E44836E00151589 /* NotificationsHandler.swift */,
+				CB9D29E42E67F1A4009EBF07 /* TuyaAlertMessageHandler.swift */,
+				CBFB49542E802A3B008B04AF /* DeviceShareLinkHandler.swift */,
+				CB624CA52E9FA77D0069D1B9 /* TuyaTimelineViewFactory.swift */,
+				CB360FFB2ED0216C00548F96 /* WiFiHandler.swift */,
+			);
+			path = Handlers;
+			sourceTree = "<group>";
+		};
+		CBA698502E010E06003E5401 /* Auth */ = {
+			isa = PBXGroup;
+			children = (
+				CBA6984F2E010E06003E5401 /* TuyaAuthService.swift */,
+			);
+			path = Auth;
+			sourceTree = "<group>";
+		};
+		CBA698522E010E06003E5401 /* Device */ = {
+			isa = PBXGroup;
+			children = (
+				CB0174812EC3718600949A00 /* TuyaDpValueService.swift */,
+				CBA698512E010E06003E5401 /* TuyaDeviceService.swift */,
+				CB0A8C7D2E1FB7F10032C5C3 /* TuyaDeviceInfoService.swift */,
+			);
+			path = Device;
+			sourceTree = "<group>";
+		};
+		CBA698542E010E06003E5401 /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				CBA698532E010E06003E5401 /* TuyaHomeService.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		CBA698562E010E06003E5401 /* User */ = {
+			isa = PBXGroup;
+			children = (
+				CBA698552E010E06003E5401 /* TuyaUserService.swift */,
+			);
+			path = User;
+			sourceTree = "<group>";
+		};
+		CBA698572E010E06003E5401 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				CBDDFA502EFD89B60096A85C /* MultiCamera */,
+				CBBBC7412EE9658800998E44 /* CloudPlayback */,
+				CB360FF82ED020E500548F96 /* Wifi */,
+				CB9D29E62E67F1C3009EBF07 /* AlertMessage */,
+				CB01CD7F2E44839400151589 /* Notifications */,
+				CBE3274C2E122A3E00857646 /* Playback */,
+				CBE9FA232E1623F600734A0A /* VideoControls */,
+				CBE9FA262E1623F800734A0A /* PTZCamera */,
+				CBA698502E010E06003E5401 /* Auth */,
+				CBA698522E010E06003E5401 /* Device */,
+				CBA698542E010E06003E5401 /* Home */,
+				CBA698562E010E06003E5401 /* User */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		CBAAB2CF2E7D36CB002D7806 /* BizUI */ = {
+			isa = PBXGroup;
+			children = (
+				CBAAB2CD2E7D197D002D7806 /* TuyaDeviceSharingUIHandler.swift */,
+				CBFFC1E42EDDCE8E000222D0 /* ThingMallManager.swift */,
+			);
+			path = BizUI;
+			sourceTree = "<group>";
+		};
+		CBBBC7412EE9658800998E44 /* CloudPlayback */ = {
+			isa = PBXGroup;
+			children = (
+				CB7F61E22E852BA400E36845 /* TuyaCloudStorageService.swift */,
+				CBBBC7422EE9659100998E44 /* TuyaCloudPlaybackService.swift */,
+			);
+			path = CloudPlayback;
+			sourceTree = "<group>";
+		};
+		CBDDFA502EFD89B60096A85C /* MultiCamera */ = {
+			isa = PBXGroup;
+			children = (
+				CB5F24AE2F013EF0002B0A16 /* TuyaMultiCameraManager.swift */,
+				CB5F24AC2F013EEC002B0A16 /* TuyaCameraInstance.swift */,
+			);
+			path = MultiCamera;
+			sourceTree = "<group>";
+		};
+		CBE3274C2E122A3E00857646 /* Playback */ = {
+			isa = PBXGroup;
+			children = (
+				CBE327492E122A1D00857646 /* TuyaPlaybackService.swift */,
+				CBE327692E13A1A100857646 /* TuyaPlaybackCameraManager.swift */,
+				CBE3276B2E13A1B300857646 /* TuyaPlaybackStateManager.swift */,
+			);
+			path = Playback;
+			sourceTree = "<group>";
+		};
+		CBE3275A2E12660900857646 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				CB91E3372EAC62EE00566AEB /* TuyaMultiCameraFactory.swift */,
+				CBE327582E12660900857646 /* CameraVideoView.swift */,
+				CBE327592E12660900857646 /* TuyaPlaybackViewFactory.swift */,
+				CB6F827A2E7BFF99008A9D0B /* EncryptedImageView.swift */,
+				CB1EE8582EAB76E600113C85 /* TuyaMultiCameraView.swift */,
+				CBBBC7442EE965A100998E44 /* TuyaCloudPlaybackViewFactory.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		CBE9FA232E1623F600734A0A /* VideoControls */ = {
+			isa = PBXGroup;
+			children = (
+				CB1EE84A2EAB329D00113C85 /* TuyaVideoControlService.swift */,
+			);
+			path = VideoControls;
+			sourceTree = "<group>";
+		};
+		CBE9FA262E1623F800734A0A /* PTZCamera */ = {
+			isa = PBXGroup;
+			children = (
+				CBE9FA252E1623F800734A0A /* TuyaPtzService.swift */,
+				CB01747F2EC3103300949A00 /* TuyaCollectionPointService.swift */,
+			);
+			path = PTZCamera;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		331C8080294A63A400263BE5 /* RunnerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 331C8087294A63A400263BE5 /* Build configuration list for PBXNativeTarget "RunnerTests" */;
+			buildPhases = (
+				63D97CB66547F93B3A053A43 /* [CP] Check Pods Manifest.lock */,
+				331C807D294A63A400263BE5 /* Sources */,
+				331C807F294A63A400263BE5 /* Resources */,
+				8EFB9517A77D456105772875 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				331C8086294A63A400263BE5 /* PBXTargetDependency */,
+			);
+			name = RunnerTests;
+			productName = RunnerTests;
+			productReference = 331C8081294A63A400263BE5 /* RunnerTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		97C146ED1CF9000F007C117D /* Runner */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 97C147051CF9000F007C117D /* Build configuration list for PBXNativeTarget "Runner" */;
+			buildPhases = (
+				E9E2DB2F2BF64C33C96619C0 /* [CP] Check Pods Manifest.lock */,
+				9740EEB61CF901F6004384FC /* Run Script */,
+				97C146EA1CF9000F007C117D /* Sources */,
+				97C146EB1CF9000F007C117D /* Frameworks */,
+				97C146EC1CF9000F007C117D /* Resources */,
+				9705A1C41CF9048500538489 /* Embed Frameworks */,
+				3B06AD1E1E4923F5004D2608 /* Thin Binary */,
+				CBDF5FF02E8A5EFD00542501 /* CopyFiles */,
+				8C4B3256AFB88B8F90E0F21D /* [CP] Embed Pods Frameworks */,
+				2D6B59BCCF1B2169788C299C /* [CP] Copy Pods Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Runner;
+			productName = Runner;
+			productReference = 97C146EE1CF9000F007C117D /* Runner.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		97C146E61CF9000F007C117D /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1510;
+				ORGANIZATIONNAME = "";
+				TargetAttributes = {
+					331C8080294A63A400263BE5 = {
+						CreatedOnToolsVersion = 14.0;
+						TestTargetID = 97C146ED1CF9000F007C117D;
+					};
+					97C146ED1CF9000F007C117D = {
+						CreatedOnToolsVersion = 7.3.1;
+						LastSwiftMigration = 1100;
+					};
+				};
+			};
+			buildConfigurationList = 97C146E91CF9000F007C117D /* Build configuration list for PBXProject "Runner" */;
+			compatibilityVersion = "Xcode 9.3";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 97C146E51CF9000F007C117D;
+			packageReferences = (
+				CBBC11932E98B89A00220D5D /* XCRemoteSwiftPackageReference "facebook-ios-sdk" */,
+			);
+			productRefGroup = 97C146EF1CF9000F007C117D /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				97C146ED1CF9000F007C117D /* Runner */,
+				331C8080294A63A400263BE5 /* RunnerTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		331C807F294A63A400263BE5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		97C146EC1CF9000F007C117D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CBDF5FF12E8A6A0400542501 /* thing_custom_config.json in Resources */,
+				97C147011CF9000F007C117D /* LaunchScreen.storyboard in Resources */,
+				3B3967161E833CAA004F5970 /* AppFrameworkInfo.plist in Resources */,
+				CBA698382E0108DE003E5401 /* README.md in Resources */,
+				97C146FE1CF9000F007C117D /* Assets.xcassets in Resources */,
+				97C146FC1CF9000F007C117D /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		2D6B59BCCF1B2169788C299C /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Runner/Pods-Runner-resources-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Copy Pods Resources";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Runner/Pods-Runner-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Runner/Pods-Runner-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		3B06AD1E1E4923F5004D2608 /* Thin Binary */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 12;
+			files = (
+			);
+			inputPaths = (
+				"${TARGET_BUILD_DIR}/${INFOPLIST_PATH}",
+			);
+			name = "Thin Binary";
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "/bin/sh \"$FLUTTER_ROOT/packages/flutter_tools/bin/xcode_backend.sh\" embed_and_thin\n";
+		};
+		63D97CB66547F93B3A053A43 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-RunnerTests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		8C4B3256AFB88B8F90E0F21D /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Runner/Pods-Runner-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Runner/Pods-Runner-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Runner/Pods-Runner-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		9740EEB61CF901F6004384FC /* Run Script */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "Run Script";
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "/bin/sh \"$FLUTTER_ROOT/packages/flutter_tools/bin/xcode_backend.sh\" build";
+		};
+		E9E2DB2F2BF64C33C96619C0 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-Runner-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		331C807D294A63A400263BE5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				331C808B294A63AB00263BE5 /* RunnerTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		97C146EA1CF9000F007C117D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CB360FFC2ED0216C00548F96 /* WiFiHandler.swift in Sources */,
+				74858FAF1ED2DC5600515810 /* AppDelegate.swift in Sources */,
+				1498D2341E8E89220040F4C2 /* GeneratedPluginRegistrant.m in Sources */,
+				CBE3275B2E12660900857646 /* TuyaPlaybackViewFactory.swift in Sources */,
+				CBE3276C2E13A1B300857646 /* TuyaPlaybackStateManager.swift in Sources */,
+				CBE3275C2E12660900857646 /* CameraVideoView.swift in Sources */,
+				CB9D29E82E67F1D4009EBF07 /* TuyaAlertMessageService.swift in Sources */,
+				CB1EE8592EAB76E600113C85 /* TuyaMultiCameraView.swift in Sources */,
+				CB01CD812E4483A200151589 /* TuyaNotificationsService.swift in Sources */,
+				CBE3274A2E122A1D00857646 /* TuyaPlaybackService.swift in Sources */,
+				CB1EE84B2EAB329D00113C85 /* TuyaVideoControlService.swift in Sources */,
+				CBA698592E010E06003E5401 /* TuyaAuthHandler.swift in Sources */,
+				CB0174802EC3103300949A00 /* TuyaCollectionPointService.swift in Sources */,
+				CBE327472E12291D00857646 /* TuyaPlaybackHandler.swift in Sources */,
+				CB0A8C7E2E1FB7F10032C5C3 /* TuyaDeviceInfoService.swift in Sources */,
+				CB91E3382EAC62EF00566AEB /* TuyaMultiCameraFactory.swift in Sources */,
+				CBE9FA272E1623F800734A0A /* TuyaPtzService.swift in Sources */,
+				CB01CD7C2E44836E00151589 /* NotificationsHandler.swift in Sources */,
+				CB6F827B2E7BFF99008A9D0B /* EncryptedImageView.swift in Sources */,
+				CBA6985A2E010E06003E5401 /* TuyaAuthService.swift in Sources */,
+				CBBBC7432EE9659100998E44 /* TuyaCloudPlaybackService.swift in Sources */,
+				CBB3E4872E0BF73500E5AF56 /* TuyaBluetoothHandler.swift in Sources */,
+				CBAAB2CE2E7D197E002D7806 /* TuyaDeviceSharingUIHandler.swift in Sources */,
+				CB0174822EC3718600949A00 /* TuyaDpValueService.swift in Sources */,
+				CBA6985B2E010E06003E5401 /* TuyaHomeHandler.swift in Sources */,
+				CBA6985C2E010E06003E5401 /* TuyaHomeService.swift in Sources */,
+				CB7F61E92E852F2100E36845 /* TuyaCloudStorageHandler.swift in Sources */,
+				CBDE17622E03F01B00C5BF8B /* TuyaCameraHandler.swift in Sources */,
+				CBBBC7452EE965A100998E44 /* TuyaCloudPlaybackViewFactory.swift in Sources */,
+				CBA6985D2E010E06003E5401 /* TuyaUserService.swift in Sources */,
+				CBA6985E2E010E06003E5401 /* TuyaErrorHandler.swift in Sources */,
+				CB9D29E52E67F1A4009EBF07 /* TuyaAlertMessageHandler.swift in Sources */,
+				CB0A8C7C2E1FB7DE0032C5C3 /* TuyaDeviceInfoHandler.swift in Sources */,
+				CB624CA62E9FA77E0069D1B9 /* TuyaTimelineViewFactory.swift in Sources */,
+				CBA6985F2E010E06003E5401 /* TuyaDevicePairingHandler.swift in Sources */,
+				CBDF5FEE2E8A29D500542501 /* TuyaSmartSceneHandler.swift in Sources */,
+				CB2E8C2D2E8D1F9E00F8D2AE /* PushManagementService.swift in Sources */,
+				CB5F24AF2F013EF0002B0A16 /* TuyaMultiCameraManager.swift in Sources */,
+				CBFB49552E802A3B008B04AF /* DeviceShareLinkHandler.swift in Sources */,
+				CB5F24AD2F013EEC002B0A16 /* TuyaCameraInstance.swift in Sources */,
+				CBA698602E010E06003E5401 /* TuyaError.swift in Sources */,
+				CB2E8C2B2E8D1F8000F8D2AE /* PushManagementHandler.swift in Sources */,
+				CBA698612E010E06003E5401 /* TuyaDeviceService.swift in Sources */,
+				CBDF19992EFE2B6D00FD3B1D /* TuyaCameraConnectionService.swift in Sources */,
+				CBA698622E010E06003E5401 /* TuyaServiceExtensions.swift in Sources */,
+				CB6F82772E7BA0DF008A9D0B /* ImageDecryptService.swift in Sources */,
+				CB5F24A52F013715002B0A16 /* TuyaMultiCameraPlugin.swift in Sources */,
+				CBDF19972EFE279100FD3B1D /* TuyaSmartDevice+WirelessAwake.swift in Sources */,
+				CBE3276A2E13A1A100857646 /* TuyaPlaybackCameraManager.swift in Sources */,
+				CBFFC1E52EDDCE8E000222D0 /* ThingMallManager.swift in Sources */,
+				CB8D329A2EDDE3D0000D084B /* TuyaMallHandler.swift in Sources */,
+				CB7F61E32E852BA400E36845 /* TuyaCloudStorageService.swift in Sources */,
+				CB360FFA2ED020EE00548F96 /* WiFiService.swift in Sources */,
+				CBBBC7402EE9657800998E44 /* TuyaCloudPlaybackHandler.swift in Sources */,
+				CB3988932E0E51BF00E91A85 /* TuyaVideoControlHandler.swift in Sources */,
+				CBA698632E010E06003E5401 /* TuyaUserProfileHandler.swift in Sources */,
+				CB2C50D02E0A99FE00468EA2 /* TuyaPtzHandler.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		331C8086294A63A400263BE5 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 97C146ED1CF9000F007C117D /* Runner */;
+			targetProxy = 331C8085294A63A400263BE5 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		97C146FA1CF9000F007C117D /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				97C146FB1CF9000F007C117D /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		97C146FF1CF9000F007C117D /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				97C147001CF9000F007C117D /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		249021D3217E4FDB00AE95B9 /* Profile */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Profile;
+		};
+		249021D4217E4FDB00AE95B9 /* Profile */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 7AFA3C8E1D35360C0083082E /* Release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = Runner/Runner.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = Z8F86X6QRH;
+				ENABLE_BITCODE = NO;
+				INFOPLIST_FILE = Runner/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = 4SGen;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.lifestyle";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"$(SRCROOT)/Build",
+				);
+				MARKETING_VERSION = 1.0.7;
+				PRODUCT_BUNDLE_IDENTIFIER = com.4sgen.cameraiot;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_OBJC_BRIDGING_HEADER = "$(SRCROOT)/Runner/Runner-Bridging-Header.h";
+				SWIFT_VERSION = 5.0;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Profile;
+		};
+		331C8088294A63A400263BE5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 414CB2FABE385D0F170349F3 /* Pods-RunnerTests.debug.xcconfig */;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = vn.adstechnology.cloudcam.RunnerTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Runner.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Runner";
+			};
+			name = Debug;
+		};
+		331C8089294A63A400263BE5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 61FFE3E7D063065580CCBBE8 /* Pods-RunnerTests.release.xcconfig */;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = vn.adstechnology.cloudcam.RunnerTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Runner.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Runner";
+			};
+			name = Release;
+		};
+		331C808A294A63A400263BE5 /* Profile */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 22D6349B4E474254D916E30C /* Pods-RunnerTests.profile.xcconfig */;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = vn.adstechnology.cloudcam.RunnerTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Runner.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Runner";
+			};
+			name = Profile;
+		};
+		97C147031CF9000F007C117D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		97C147041CF9000F007C117D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		97C147061CF9000F007C117D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 9740EEB21CF90195004384FC /* Debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = Runner/Runner.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = Z8F86X6QRH;
+				ENABLE_BITCODE = NO;
+				INFOPLIST_FILE = Runner/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = 4SGen;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.lifestyle";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"$(SRCROOT)/Build",
+				);
+				MARKETING_VERSION = 1.0.7;
+				PRODUCT_BUNDLE_IDENTIFIER = com.4sgen.cameraiot;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_OBJC_BRIDGING_HEADER = "$(SRCROOT)/Runner/Runner-Bridging-Header.h";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Debug;
+		};
+		97C147071CF9000F007C117D /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 7AFA3C8E1D35360C0083082E /* Release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = Runner/Runner.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = Z8F86X6QRH;
+				ENABLE_BITCODE = NO;
+				INFOPLIST_FILE = Runner/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = 4SGen;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.lifestyle";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"$(SRCROOT)/Build",
+				);
+				MARKETING_VERSION = 1.0.7;
+				PRODUCT_BUNDLE_IDENTIFIER = com.4sgen.cameraiot;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_OBJC_BRIDGING_HEADER = "$(SRCROOT)/Runner/Runner-Bridging-Header.h";
+				SWIFT_VERSION = 5.0;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		331C8087294A63A400263BE5 /* Build configuration list for PBXNativeTarget "RunnerTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				331C8088294A63A400263BE5 /* Debug */,
+				331C8089294A63A400263BE5 /* Release */,
+				331C808A294A63A400263BE5 /* Profile */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		97C146E91CF9000F007C117D /* Build configuration list for PBXProject "Runner" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				97C147031CF9000F007C117D /* Debug */,
+				97C147041CF9000F007C117D /* Release */,
+				249021D3217E4FDB00AE95B9 /* Profile */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		97C147051CF9000F007C117D /* Build configuration list for PBXNativeTarget "Runner" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				97C147061CF9000F007C117D /* Debug */,
+				97C147071CF9000F007C117D /* Release */,
+				249021D4217E4FDB00AE95B9 /* Profile */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		CBBC11932E98B89A00220D5D /* XCRemoteSwiftPackageReference "facebook-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/facebook/facebook-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 14.1.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+	};
+	rootObject = 97C146E61CF9000F007C117D /* Project object */;
+}

@@ -1,0 +1,16 @@
+{
+  "config": {
+    "appId": 123,
+    "thingAppKey": "he4a3mhcruesa55js7kws",
+    "appScheme": "ThingSmart",
+    "hotspotPrefixs": [
+      "SmartLife"
+    ],
+    "needBle": true,
+    "pay": true,
+    "need_backgroud_audio": true
+  },
+  "colors": {
+    "themeColor": "#FF5A28"
+  }
+}

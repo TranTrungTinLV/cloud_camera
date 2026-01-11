@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5">
+
+    <com.thingclips.smart.android.camera.timeline.ThingTimelineView
+        android:id="@+id/timelineNative"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:bubbleColor="#FFFFFF"
+        app:bubbleTextColor="#000000"
+        app:timeScaleColor="#000000"
+        app:linesColor="#FFFFFF"
+        app:topTextMargin="6dp"
+        app:bottomTextMargin="6dp"
+        app:smallRulerHeight="4dp"
+        app:leftTextMargin="4dp"
+        app:rightTextMargin="4dp"
+        app:bigTickHeight="10dp"
+        app:landscapeBgColor="#00FF00"
+    />
+</FrameLayout>
+
+

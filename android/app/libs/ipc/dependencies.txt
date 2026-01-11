@@ -1,0 +1,264 @@
+D/Thing   (28760): Business business decryptWithBase64 string: {"result":{"datas":[{"actionURL":"tuyaSmart://panel?devId=a344236acb1f32b20dfdar","attachAudios":[],"attachPics":"https://encrypt-pic-sg.iotbing.com/v1/api/pics?picKey=330e5caf78d56447b55fa2ccd5be82b4466ba5ff6eab679b2ad518b285ffec74&keyId=000e693b862504&iv=70fa91eb6bb8d5a541d8483f34ed9c13&dst=https%3A%2F%2Fty-sg-storage30.oss-ap-southeast-1.aliyuncs.com%2Ff06db0-601299052-jdwsc182315e08c5f539%2Funify%2F1765509441.jpeg%3FExpires%3D1765513045%26OSSAccessKeyId%3DLTAI5tE8FjRxz1o6eUUqVeBc%26Signature%3Dedz1XN5bf22xmuWjHhvOWba59Ow%253D","attachVideos":[],"bigMsgType":1,"dateTime":"2025-12-12 10:17","homeId":601299052,"homeName":"My Home","icon":"https://images.tuyaus.com/smart/icon/ay1519800722250B425i/003697ca23e5a55a21842bfc1ce97ffe.jpg","id":1999317625968009261,"idStr":"1999317625968009261","isExpirePics":false,"isExpireVideos":false,"isHandleRosettaTemplate":true,"isNeedPullEncKey":false,"msgCode":"ipc_motion","msgContent":"P1-4G-4MP-SEA has detected movement","msgSrcId":"a344236acb1f32b20dfdar","msgTitle":"Motion detected","msgType":4,"msgTypeContent":"Motion detected","provider":"11.0","readStatus":0,"sceneId":"6qa9e2140c987c068eeb3dx5","time":1765509441,"uid":"sg1764208507554y5vHq"},{"actionURL":"tuyaSmart://panel?devId=a344236acb1f32b20dfdar","attachAudios":[],"attachPics":"https://encrypt-pic-sg.iotbing.com/v1/api/pics?picKey=7d276f24cfedbe88862f4d2cb33bbfa5d189c75846cce667d835b54ef8516aca&keyId=000e693b862504&iv=4b68d47bd18dfbdb8e9f3f58fd1850f7&dst=https%3A%2F%2Fty-sg-storage30.oss-ap-southeast-1.aliyuncs.com%2Ff06db0-601299052-jdwsc182315e08c5f539%2Funify%2F1765509435.jpeg%3FExpires%3D1765513045%26OSSAccessKeyId%3DLTAI5tE8FjRxz1o6eUUqVeBc%26Signature%3D91lg4K71zRE31WdDe%252BJ2tdg4WNY%253D","attachVideos":[],"bigMsgType":1,"dateTime":"2025-12-12 10:17","homeId":601299052,"homeName":"My Home","icon":"https://images.tuyaus.com/smart/icon/ay1519800722250B425i/003697ca23e5a55a21842bfc1ce97ffe.jpg","id":1999317618682503242,"idStr":"1999317618682503242","isExpirePics":false,"isExpireVideos":false,"isHandleRosettaTemplate":true,"isNeedPullEncKey":false,"msgCode":"ipc_motion","msgContent":"P1-4G-4MP-SEA has detected movement","msgSrcId":"a344236acb1f32b20dfdar","msgTitle":"Motion detected","msgType":4,"msgTypeContent":"Motion detected","provider":"11.0","readStatus":0,"sceneId":"6qa9e2140c987c068eeb3dx5","time":1765509435,"uid":"sg1764208507554y5vHq"},{"actionURL":"tuyaSmart://panel?devId=a344236acb1f32b20dfdar","attachAudios":[],"attachPics":"https://encrypt-pic-sg.iotbing.com/v1/api/pics?picKey=85f03a767581415138deb473a8ed5912174e82a3242b3d7022a1114638701c34&keyId=000e693b862504&iv=f49fce2988038f695705be97aacd6d14&dst=https%3A%2F%2Fty-sg-storage30.oss-ap-southeast-1.aliyuncs.com%2Ff06db0-601299052-jdwsc182315e08c5f539%2Funify%2F1765509379.jpeg%3FExpires%3D1765513045%26OSSAccessKeyId%3DLTAI5tE8FjRxz1o6eUUqVeBc%26Signature%3D9GVq0or9RYNEovnHpzTlC4da0sc%253D","attachVideos":[],"bigMsgType":1,"dateTime":"2025-12-12 10:16","homeId":601299052,"homeName":"My Home","icon":"https://images.tuyaus.com/smart/icon/ay1519800722250B425i/003697ca23e5a55a21842bfc1ce97ffe.jpg","id":1999317367603077155,"idStr":"1999317367603077155","isExpirePics":false,"isExpireVideos":false,"isHandleRosettaTemplate":true,"isNeedPullEncKey":false,"msgCode":"ipc_motion","msgContent":"P1-4G-4MP-SEA has detected movement","msgSrcId":"a344236acb1f32b20dfdar","msgTitle":"Motion detected","msgType":4,"msgTypeContent":"Motion detected","provider":"11.0","readStatus":0,"sceneId":"6qa9e2140c987c068eeb3dx5","time":1765509379,"uid":"sg1764208507554y5vHq"},{"actionURL":"tuyaSmart://panel?devId=a3b8f919c8d6b18256qfbi","attachAudios":[],"attachPics":"https://encrypt-pic-sg.iotbing.com/v1/api/pics?picKey=55b86de66ef2c2a3dd49303016400115b8382cb896b60c46fc1c64e244271f67&keyId=000e693b862504&iv=075ad1be029927d5e87929ec75920105&dst=https%3A%2F%2Fty-sg-storage30.oss-ap-southeast-1.aliyuncs.com%2F4d7023-601299052-zkxc45de062bf35b4c3a%2Funify%2F1765509373.jpeg%3FExpires%3D1765513045%26OSSAccessKeyId%3
+D/TuyaMsg (28760):   "msgTypeContent": "Motion detected",
+D/TuyaMsg (28760):   "msgCode": "ipc_motion",
+D/TuyaMsg (28760):   "msgContent": "P1-4G-4MP-SEA has detected movement",
+D/TuyaMsg (28760):   "msgTypeContent": "Motion detected",
+D/TuyaMsg (28760):   "msgCode": "ipc_motion",
+D/TuyaMsg (28760):   "msgContent": "P1-4G-4MP-SEA has detected movement",
+D/TuyaMsg (28760):   "msgTypeContent": "Motion detected",
+D/TuyaMsg (28760):   "msgCode": "ipc_motion",
+D/TuyaMsg (28760):   "msgContent": "P1-4G-4MP-SEA has detected movement",
+D/TuyaMsg (28760):   "msgTypeContent": "Human body detected",
+D/TuyaMsg (28760):   "msgCode": "ipc_human",
+D/TuyaMsg (28760):   "msgContent": "2 mắt has detected human body.",
+D/TuyaMsg (28760):   "msgTypeContent": "Motion detected",
+D/TuyaMsg (28760):   "msgCode": "ipc_motion",
+D/TuyaMsg (28760):   "msgContent": "P1-4G-4MP-SEA has detected movement",
+D/TuyaMsg (28760):   "msgTypeContent": "Motion detected",
+D/TuyaMsg (28760):   "msgCode": "ipc_motion",
+D/TuyaMsg (28760):   "msgContent": "P1-4G-4MP-SEA has detected movement",
+D/TuyaMsg (28760):   "msgTypeContent": "Motion detected",
+D/TuyaMsg (28760):   "msgCode": "ipc_motion",
+D/TuyaMsg (28760):   "msgContent": "P1-4G-4MP-SEA has detected movement",
+D/TuyaMsg (28760):   "msgTypeContent": "Human body detected",
+D/TuyaMsg (28760):   "msgCode": "ipc_human",
+D/TuyaMsg (28760):   "msgContent": "2 mắt has detected human body.",
+D/TuyaMsg (28760):   "msgTypeContent": "Motion detected",
+D/TuyaMsg (28760):   "msgCode": "ipc_motion",
+D/TuyaMsg (28760):   "msgContent": "P1-4G-4MP-SEA has detected movement",
+D/TuyaMsg (28760):   "msgTypeContent": "Motion detected",
+D/TuyaMsg (28760):   "msgCode": "ipc_motion",
+D/TuyaMsg (28760):   "msgContent": "P1-4G-4MP-SEA has detected movement",
+D/TuyaMsg (28760):   "msgTypeContent": "Human body detected",
+D/TuyaMsg (28760):   "msgCode": "ipc_human",
+D/TuyaMsg (28760):   "msgContent": "2 mắt has detected human body.",
+D/TuyaMsg (28760):   "msgTypeContent": "Motion detected",
+D/TuyaMsg (28760):   "msgCode": "ipc_motion",
+D/TuyaMsg (28760):   "msgTypeContent": "Motion detected",
+D/TuyaMsg (28760):   "msgCode": "ipc_motion",
+D/TuyaMsg (28760):   "msgContent": "P1-4G-4MP-SEA has detected movement",
+D/TuyaMsg (28760):   "msgTypeContent": "Motion detected",
+D/TuyaMsg (28760):   "msgCode": "ipc_motion",
+D/TuyaMsg (28760):   "msgContent": "P1-4G-4MP-SEA has detected movement",
+D/TuyaMsg (28760):   "msgTypeContent": "Human body detected",
+D/TuyaMsg (28760):   "msgCode": "ipc_human",
+D/TuyaMsg (28760):   "msgContent": "2 mắt has detected human body.",
+D/TuyaMsg (28760):   "msgTypeContent": "Motion detected",
+D/TuyaMsg (28760):   "msgCode": "ipc_motion",
+D/TuyaMsg (28760):   "msgContent": "P1-4G-4MP-SEA has detected movement",
+D/TuyaMsg (28760):   "msgTypeContent": "Human body detected",
+D/TuyaMsg (28760):   "msgCode": "ipc_human",
+D/TuyaMsg (28760):   "msgContent": "2 mắt has detected human body.",
+D/TuyaMsg (28760):   "msgTypeContent": "Motion detected",
+D/TuyaMsg (28760):   "msgCode": "ipc_motion",
+D/TuyaMsg (28760):   "msgContent": "P1-4G-4MP-SEA has detected movement",
+D/TuyaMsg (28760):   "msgTypeContent": "Motion detected",
+D/TuyaMsg (28760):   "msgCode": "ipc_motion",
+D/TuyaMsg (28760):   "msgContent": "P1-4G-4MP-SEA has detected movement",
+D/TuyaMsg (28760):   "msgTypeContent": "Motion detected",
+D/TuyaMsg (28760):   "msgCode": "ipc_motion",
+D/TuyaMsg (28760):   "msgContent": "P1-4G-4MP-SEA has detected movement",
+D/TuyaMsg (28760):   "msgTypeContent": "Human body detected",
+D/TuyaMsg (28760):   "msgCode": "ipc_human",
+D/TuyaMsg (28760):   "msgContent": "2 mắt has detected human body.",
+D/TuyaMsg (28760):   "msgTypeContent": "Human body detected",
+D/TuyaMsg (28760):   "msgCode": "ipc_human",
+D/TuyaMsg (28760):   "msgContent": "2 mắt has detected human body.",
+D/TuyaMsg (28760):   "msgTypeContent": "Motion detected",
+D/TuyaMsg (28760):   "msgCode": "ipc_motion",
+D/TuyaMsg (28760):   "msgContent": "P1-4G-4MP-SEA has detected movement",
+D/TuyaMsg (28760):   "msgCode": "LOGIN_MSG_CENTER",
+D/TuyaMsg (28760):   "msgTypeContent": "Motion detected",
+D/TuyaMsg (28760):   "msgCode": "ipc_motion",
+D/TuyaMsg (28760):   "msgContent": "Security Camera has detected movement",
+D/TuyaMsg (28760):   "msgTypeContent": "Motion detected",
+D/TuyaMsg (28760):   "msgCode": "ipc_motion",
+D/TuyaMsg (28760):   "msgContent": "P1-4G-4MP-SEA has detected movement",
+D/TuyaMsg (28760):   "msgTypeContent": "Motion detected",
+D/TuyaMsg (28760):   "msgCode": "ipc_motion",
+D/TuyaMsg (28760):   "msgContent": "Security Camera has detected movement",
+D/TuyaMsg (28760):   "msgCode": "LOGIN_MSG_CENTER",
+D/TuyaMsg (28760):   "msgTypeContent": "Human body detected",
+D/TuyaMsg (28760):   "msgCode": "ipc_human",
+D/TuyaMsg (28760):   "msgContent": "2 mắt has detected human body.",
+D/TuyaMsg (28760):   "msgTypeContent": "Motion detected",
+D/TuyaMsg (28760):   "msgCode": "ipc_motion",
+D/TuyaMsg (28760):   "msgContent": "P1-4G-4MP-SEA has detected movement",
+D/TuyaMsg (28760):   "msgTypeContent": "Motion detected",
+D/TuyaMsg (28760):   "msgCode": "ipc_motion",
+D/TuyaMsg (28760):   "msgContent": "P1-4G-4MP-SEA has detected movement",
+D/TuyaMsg (28760):   "msgTypeContent": "Motion detected",
+D/TuyaMsg (28760):   "msgCode": "ipc_motion",
+D/TuyaMsg (28760):   "msgContent": "Security Camera has detected movement",
+D/TuyaMsg (28760):   "msgTypeContent": "Motion detected",
+D/TuyaMsg (28760):   "msgCode": "ipc_motion",
+D/TuyaMsg (28760):   "msgContent": "P1-4G-4MP-SEA has detected movement",
+D/TuyaMsg (28760):   "msgTypeContent": "Motion detected",
+D/TuyaMsg (28760):   "msgCode": "ipc_motion",
+D/TuyaMsg (28760):   "msgContent": "P1-4G-4MP-SEA has detected movement",
+D/TuyaMsg (28760):   "msgTypeContent": "Motion detected",
+D/TuyaMsg (28760):   "msgCode": "ipc_motion",
+D/TuyaMsg (28760):   "msgContent": "P1-4G-4MP-SEA has detected movement",
+D/TuyaMsg (28760):   "msgTypeContent": "Motion detected",
+D/TuyaMsg (28760):   "msgCode": "ipc_motion",
+D/TuyaMsg (28760):   "msgContent": "P1-4G-4MP-SEA has detected movement",
+D/TuyaMsg (28760):   "msgTypeContent": "Motion detected",
+D/TuyaMsg (28760):   "msgCode": "ipc_motion",
+D/TuyaMsg (28760):   "msgContent": "P1-4G-4MP-SEA has detected movement",
+D/TuyaMsg (28760):   "msgTypeContent": "Motion detected",
+D/TuyaMsg (28760):   "msgCode": "ipc_motion",
+D/TuyaMsg (28760):   "msgContent": "Security Camera has detected movement",
+D/TuyaMsg (28760):   "msgTypeContent": "Motion detected",
+D/TuyaMsg (28760):   "msgCode": "ipc_motion",
+D/TuyaMsg (28760):   "msgTypeContent": "Motion detected",
+D/TuyaMsg (28760):   "msgCode": "ipc_motion",
+D/TuyaMsg (28760):   "msgContent": "P1-4G-4MP-SEA has detected movement",
+D/TuyaMsg (28760):   "msgTypeContent": "Motion detected",
+D/TuyaMsg (28760):   "msgCode": "ipc_motion",
+D/TuyaMsg (28760):   "msgTypeContent": "Motion detected",
+D/TuyaMsg (28760):   "msgCode": "ipc_motion",
+D/TuyaMsg (28760):   "msgContent": "P1-4G-4MP-SEA has detected movement",
+D/TuyaMsg (28760):   "msgTypeContent": "Motion detected",
+D/TuyaMsg (28760):   "msgCode": "ipc_motion",
+D/TuyaMsg (28760):   "msgContent": "P1-4G-4MP-SEA has detected movement",
+D/TuyaMsg (28760):   "msgTypeContent": "Motion detected",
+D/TuyaMsg (28760):   "msgCode": "ipc_motion",
+D/TuyaMsg (28760):   "msgContent": "P1-4G-4MP-SEA has detected movement",
+D/TuyaMsg (28760):   "msgTypeContent": "Motion detected",
+D/TuyaMsg (28760):   "msgCode": "ipc_motion",
+D/TuyaMsg (28760):   "msgContent": "Security Camera has detected movement",
+D/TuyaMsg (28760):   "msgTypeContent": "Human body detected",
+D/TuyaMsg (28760):   "msgCode": "ipc_human",
+D/TuyaMsg (28760):   "msgContent": "2 mắt has detected human body.",
+D/TuyaMsg (28760):   "msgTypeContent": "Motion detected",
+D/TuyaMsg (28760):   "msgCode": "ipc_motion",
+D/TuyaMsg (28760):   "msgContent": "Security Camera has detected movement",
+D/TuyaMsg (28760):   "msgTypeContent": "Motion detected",
+D/TuyaMsg (28760):   "msgCode": "ipc_motion",
+D/TuyaMsg (28760):   "msgContent": "P1-4G-4MP-SEA has detected movement",
+D/TuyaMsg (28760):   "msgTypeContent": "Motion detected",
+D/TuyaMsg (28760):   "msgCode": "ipc_motion",
+D/TuyaMsg (28760):   "msgContent": "P1-4G-4MP-SEA has detected movement",
+D/TuyaMsg (28760):   "msgTypeContent": "Human body detected",
+D/TuyaMsg (28760):   "msgCode": "ipc_human",
+D/TuyaMsg (28760):   "msgContent": "2 mắt has detected human body.",
+D/TuyaMsg (28760):   "msgTypeContent": "Motion detected",
+D/TuyaMsg (28760):   "msgCode": "ipc_motion",
+D/TuyaMsg (28760):   "msgTypeContent": "Motion detected",
+D/TuyaMsg (28760):   "msgCode": "ipc_motion",
+D/TuyaMsg (28760):   "msgContent": "Security Camera has detected movement",
+D/TuyaMsg (28760):   "msgTypeContent": "Human body detected",
+D/TuyaMsg (28760):   "msgCode": "ipc_human",
+D/TuyaMsg (28760):   "msgContent": "2 mắt has detected human body.",
+D/TuyaMsg (28760):   "msgTypeContent": "Motion detected",
+D/TuyaMsg (28760):   "msgCode": "ipc_motion",
+D/TuyaMsg (28760):   "msgContent": "P1-4G-4MP-SEA has detected movement",
+D/TuyaMsg (28760):   "msgTypeContent": "Motion detected",
+D/TuyaMsg (28760):   "msgCode": "ipc_motion",
+D/TuyaMsg (28760):   "msgContent": "Security Camera has detected movement",
+D/TuyaMsg (28760):   "msgTypeContent": "Human body detected",
+D/TuyaMsg (28760):   "msgCode": "ipc_human",
+D/TuyaMsg (28760):   "msgContent": "2 mắt has detected human body.",
+D/TuyaMsg (28760):   "msgTypeContent": "Motion detected",
+D/TuyaMsg (28760):   "msgCode": "ipc_motion",
+D/TuyaMsg (28760):   "msgContent": "P1-4G-4MP-SEA has detected movement",
+D/TuyaMsg (28760):   "msgTypeContent": "Motion detected",
+D/TuyaMsg (28760):   "msgCode": "ipc_motion",
+D/TuyaMsg (28760):   "msgContent": "P1-4G-4MP-SEA has detected movement",
+D/TuyaMsg (28760):   "msgTypeContent": "Human body detected",
+D/TuyaMsg (28760):   "msgCode": "ipc_human",
+D/TuyaMsg (28760):   "msgContent": "2 mắt has detected human body.",
+D/TuyaMsg (28760):   "msgTypeContent": "Motion detected",
+D/TuyaMsg (28760):   "msgCode": "ipc_motion",
+D/TuyaMsg (28760):   "msgTypeContent": "Motion detected",
+D/TuyaMsg (28760):   "msgCode": "ipc_motion",
+D/TuyaMsg (28760):   "msgContent": "P1-4G-4MP-SEA has detected movement",
+D/TuyaMsg (28760):   "msgTypeContent": "Human body detected",
+D/TuyaMsg (28760):   "msgCode": "ipc_human",
+D/TuyaMsg (28760):   "msgContent": "2 mắt has detected human body.",
+D/TuyaMsg (28760):   "msgTypeContent": "Motion detected",
+D/TuyaMsg (28760):   "msgCode": "ipc_motion",
+D/TuyaMsg (28760):   "msgContent": "P1-4G-4MP-SEA has detected movement",
+D/TuyaMsg (28760):   "msgTypeContent": "Motion detected",
+D/TuyaMsg (28760):   "msgCode": "ipc_motion",
+D/TuyaMsg (28760):   "msgContent": "Security Camera has detected movement",
+D/TuyaMsg (28760):   "msgTypeContent": "Motion detected",
+D/TuyaMsg (28760):   "msgCode": "ipc_motion",
+D/TuyaMsg (28760):   "msgContent": "P1-4G-4MP-SEA has detected movement",
+D/TuyaMsg (28760):   "msgTypeContent": "Motion detected",
+D/TuyaMsg (28760):   "msgCode": "ipc_motion",
+D/TuyaMsg (28760):   "msgContent": "Security Camera has detected movement",
+D/TuyaMsg (28760):   "msgTypeContent": "Motion detected",
+D/TuyaMsg (28760):   "msgCode": "ipc_motion",
+D/TuyaMsg (28760):   "msgContent": "P1-4G-4MP-SEA has detected movement",
+D/TuyaMsg (28760):   "msgTypeContent": "Motion detected",
+D/TuyaMsg (28760):   "msgCode": "ipc_motion",
+D/TuyaMsg (28760):   "msgContent": "P1-4G-4MP-SEA has detected movement",
+D/TuyaMsg (28760): 📦 [1] msgId=1999317625968009261, msgType=4, msgCode=ipc_motion, msgSrcId=a344236acb1f32b20dfdar
+D/TuyaMsg (28760): 📦 [2] msgId=1999317618682503242, msgType=4, msgCode=ipc_motion, msgSrcId=a344236acb1f32b20dfdar
+D/TuyaMsg (28760): 📦 [3] msgId=1999317367603077155, msgType=4, msgCode=ipc_motion, msgSrcId=a344236acb1f32b20dfdar
+D/TuyaMsg (28760): 📦 [4] msgId=1999317399936962618, msgType=4, msgCode=ipc_human, msgSrcId=a3b8f919c8d6b18256qfbi
+D/TuyaMsg (28760): 📦 [5] msgId=1999317360174960733, msgType=4, msgCode=ipc_motion, msgSrcId=a344236acb1f32b20dfdar
+D/TuyaMsg (28760): 📦 [6] msgId=1999317117291208728, msgType=4, msgCode=ipc_motion, msgSrcId=a344236acb1f32b20dfdar
+D/TuyaMsg (28760): 📦 [7] msgId=1999316918279868494, msgType=4, msgCode=ipc_motion, msgSrcId=a344236acb1f32b20dfdar
+D/TuyaMsg (28760): 📦 [8] msgId=1999316798624768090, msgType=4, msgCode=ipc_human, msgSrcId=a3b8f919c8d6b18256qfbi
+D/TuyaMsg (28760): 📦 [9] msgId=1999316683608563761, msgType=4, msgCode=ipc_motion, msgSrcId=a344236acb1f32b20dfdar
+D/TuyaMsg (28760): 📦 [10] msgId=1999316676155285545, msgType=4, msgCode=ipc_motion, msgSrcId=a344236acb1f32b20dfdar
+D/TuyaMsg (28760): 📦 [11] msgId=1999316658920886355, msgType=4, msgCode=ipc_human, msgSrcId=a3b8f919c8d6b18256qfbi
+D/TuyaMsg (28760): 📦 [12] msgId=1999316527966330927, msgType=4, msgCode=ipc_motion, msgSrcId=a34ff58f675a908537rrne
+D/TuyaMsg (28760): 📦 [13] msgId=1999316507535872067, msgType=4, msgCode=ipc_motion, msgSrcId=a344236acb1f32b20dfdar
+D/TuyaMsg (28760): 📦 [14] msgId=1999316500443303970, msgType=4, msgCode=ipc_motion, msgSrcId=a344236acb1f32b20dfdar
+D/TuyaMsg (28760): 📦 [15] msgId=1999316518860492815, msgType=4, msgCode=ipc_human, msgSrcId=a3b8f919c8d6b18256qfbi
+D/TuyaMsg (28760): 📦 [16] msgId=1999316303311020093, msgType=4, msgCode=ipc_motion, msgSrcId=a344236acb1f32b20dfdar
+D/TuyaMsg (28760): 📦 [17] msgId=1999316288354131989, msgType=4, msgCode=ipc_human, msgSrcId=a3b8f919c8d6b18256qfbi
+D/TuyaMsg (28760): 📦 [18] msgId=1999316125044707335, msgType=4, msgCode=ipc_motion, msgSrcId=a344236acb1f32b20dfdar
+D/TuyaMsg (28760): 📦 [19] msgId=1999315954202320963, msgType=4, msgCode=ipc_motion, msgSrcId=a344236acb1f32b20dfdar
+D/TuyaMsg (28760): 📦 [20] msgId=1999315947235577913, msgType=4, msgCode=ipc_motion, msgSrcId=a344236acb1f32b20dfdar
+D/TuyaMsg (28760): 📦 [21] msgId=1999315989526749188, msgType=4, msgCode=ipc_human, msgSrcId=a3b8f919c8d6b18256qfbi
+D/TuyaMsg (28760): 📦 [22] msgId=1999315794185424957, msgType=4, msgCode=ipc_human, msgSrcId=a3b8f919c8d6b18256qfbi
+D/TuyaMsg (28760): 📦 [23] msgId=1999315735452586068, msgType=4, msgCode=ipc_motion, msgSrcId=a344236acb1f32b20dfdar
+D/TuyaMsg (28760): 📦 [24] msgId=1999315691001356320, msgType=0, msgCode=LOGIN_MSG_CENTER, msgSrcId=null
+D/TuyaMsg (28760): 📦 [25] msgId=1999315599787823173, msgType=4, msgCode=ipc_motion, msgSrcId=a3468897a96ec420d9irbn
+D/TuyaMsg (28760): 📦 [26] msgId=1999315533819809834, msgType=4, msgCode=ipc_motion, msgSrcId=a344236acb1f32b20dfdar
+D/TuyaMsg (28760): 📦 [27] msgId=1999315461363208227, msgType=4, msgCode=ipc_motion, msgSrcId=a3468897a96ec420d9irbn
+D/TuyaMsg (28760): 📦 [28] msgId=1999315436130275357, msgType=0, msgCode=LOGIN_MSG_CENTER, msgSrcId=null
+D/TuyaMsg (28760): 📦 [29] msgId=1999315432544149542, msgType=4, msgCode=ipc_human, msgSrcId=a3b8f919c8d6b18256qfbi
+D/TuyaMsg (28760): 📦 [30] msgId=1999315355972935759, msgType=4, msgCode=ipc_motion, msgSrcId=a344236acb1f32b20dfdar
+D/TuyaMsg (28760): 📦 [31] msgId=1999315348528041989, msgType=4, msgCode=ipc_motion, msgSrcId=a344236acb1f32b20dfdar
+D/TuyaMsg (28760): 📦 [32] msgId=1999315227782418510, msgType=4, msgCode=ipc_motion, msgSrcId=a3468897a96ec420d9irbn
+D/TuyaMsg (28760): 📦 [33] msgId=1999315258740580415, msgType=4, msgCode=ipc_motion, msgSrcId=a344236acb1f32b20dfdar
+D/TuyaMsg (28760): 📦 [34] msgId=1999315062992412746, msgType=4, msgCode=ipc_motion, msgSrcId=a344236acb1f32b20dfdar
+D/TuyaMsg (28760): 📦 [35] msgId=1999314897896218668, msgType=4, msgCode=ipc_motion, msgSrcId=a344236acb1f32b20dfdar
+D/TuyaMsg (28760): 📦 [36] msgId=1999314890669432872, msgType=4, msgCode=ipc_motion, msgSrcId=a344236acb1f32b20dfdar
+D/TuyaMsg (28760): 📦 [37] msgId=1999314718702964773, msgType=4, msgCode=ipc_motion, msgSrcId=a344236acb1f32b20dfdar
+D/TuyaMsg (28760): 📦 [38] msgId=1999314702043193401, msgType=4, msgCode=ipc_motion, msgSrcId=a3468897a96ec420d9irbn
+D/TuyaMsg (28760): 📦 [39] msgId=1999314710792507452, msgType=4, msgCode=ipc_motion, msgSrcId=a34ff58f675a908537rrne
+D/TuyaMsg (28760): 📦 [40] msgId=1999314712247935040, msgType=4, msgCode=ipc_motion, msgSrcId=a344236acb1f32b20dfdar
+D/TuyaMsg (28760): 📦 [41] msgId=1999314580043472941, msgType=4, msgCode=ipc_motion, msgSrcId=a34ff58f675a908537rrne
+D/TuyaMsg (28760): 📦 [42] msgId=1999314566336487432, msgType=4, msgCode=ipc_motion, msgSrcId=a344236acb1f32b20dfdar
+D/TuyaMsg (28760): 📦 [43] msgId=1999314443552432180, msgType=4, msgCode=ipc_motion, msgSrcId=a344236acb1f32b20dfdar
+D/TuyaMsg (28760): 📦 [44] msgId=1999314246365618255, msgType=4, msgCode=ipc_motion, msgSrcId=a344236acb1f32b20dfdar
+D/TuyaMsg (28760): 📦 [45] msgId=1999314214069473357, msgType=4, msgCode=ipc_motion, msgSrcId=a3468897a96ec420d9irbn
+D/TuyaMsg (28760): 📦 [46] msgId=1999314218448330804, msgType=4, msgCode=ipc_human, msgSrcId=a3b8f919c8d6b18256qfbi
+D/TuyaMsg (28760): 📦 [47] msgId=1999314114727387229, msgType=4, msgCode=ipc_motion, msgSrcId=a3468897a96ec420d9irbn
+D/TuyaMsg (28760): 📦 [48] msgId=1999314092430463020, msgType=4, msgCode=ipc_motion, msgSrcId=a344236acb1f32b20dfdar
+D/TuyaMsg (28760): 📦 [49] msgId=1999314080766107743, msgType=4, msgCode=ipc_motion, msgSrcId=a344236acb1f32b20dfdar
+D/TuyaMsg (28760): 📦 [50] msgId=1999314074009079904, msgType=4, msgCode=ipc_human, msgSrcId=a3b8f919c8d6b18256qfbi
+D/TuyaMsg (28760): 📦 [51] msgId=1999314003322474578, msgType=4, msgCode=ipc_motion, msgSrcId=a34ff58f675a908537rrne
+D/TuyaMsg (28760): 📦 [52] msgId=1999313955880701960, msgType=4, msgCode=ipc_motion, msgSrcId=a3468897a96ec420d9irbn
+D/TuyaMsg (28760): 📦 [53] msgId=1999313943570423885, msgType=4, msgCode=ipc_human, msgSrcId=a3b8f919c8d6b18256qfbi
+D/TuyaMsg (28760): 📦 [54] msgId=1999313869809393740, msgType=4, msgCode=ipc_motion, msgSrcId=a344236acb1f32b20dfdar
+D/TuyaMsg (28760): 📦 [55] msgId=1999313717086396496, msgType=4, msgCode=ipc_motion, msgSrcId=a3468897a96ec420d9irbn
+D/TuyaMsg (28760): 📦 [56] msgId=1999313773428482097, msgType=4, msgCode=ipc_human, msgSrcId=a3b8f919c8d6b18256qfbi
+D/TuyaMsg (28760): 📦 [57] msgId=1999313683229970450, msgType=4, msgCode=ipc_motion, msgSrcId=a344236acb1f32b20dfdar
+D/TuyaMsg (28760): 📦 [58] msgId=1999313653018402864, msgType=4, msgCode=ipc_motion, msgSrcId=a344236acb1f32b20dfdar
+D/TuyaMsg (28760): 📦 [59] msgId=1999313589734739987, msgType=4, msgCode=ipc_human, msgSrcId=a3b8f919c8d6b18256qfbi
+D/TuyaMsg (28760): 📦 [60] msgId=1999313503059447860, msgType=4, msgCode=ipc_motion, msgSrcId=a34ff58f675a908537rrne
+D/TuyaMsg (28760): 📦 [61] msgId=1999313487821541473, msgType=4, msgCode=ipc_motion, msgSrcId=a344236acb1f32b20dfdar
+D/TuyaMsg (28760): 📦 [62] msgId=1999313419227897866, msgType=4, msgCode=ipc_human, msgSrcId=a3b8f919c8d6b18256qfbi
+D/TuyaMsg (28760): 📦 [63] msgId=1999313356200087611, msgType=4, msgCode=ipc_motion, msgSrcId=a344236acb1f32b20dfdar
+D/TuyaMsg (28760): 📦 [64] msgId=1999313051454541859, msgType=4, msgCode=ipc_motion, msgSrcId=a3468897a96ec420d9irbn
+D/TuyaMsg (28760): 📦 [65] msgId=1999312928204922964, msgType=4, msgCode=ipc_motion, msgSrcId=a344236acb1f32b20dfdar
+D/TuyaMsg (28760): 📦 [66] msgId=1999312897464864836, msgType=4, msgCode=ipc_motion, msgSrcId=a3468897a96ec420d9irbn
+D/TuyaMsg (28760): 📦 [67] msgId=1999312754795614232, msgType=4, msgCode=ipc_motion, msgSrcId=a344236acb1f32b20dfdar
+D/TuyaMsg (28760): 📦 [68] msgId=1999312747392671761, msgType=4, msgCode=ipc_motion, msgSrcId=a344236acb1f32b20dfdar

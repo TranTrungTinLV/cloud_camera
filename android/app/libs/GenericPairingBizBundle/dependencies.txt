@@ -1,0 +1,4 @@
+ dependencies { 
+   api enforcedPlatform("com.thingclips.smart:thingsmart-BizBundlesBom:6.11.0")
+   implementation 'com.thingclips.smart:ThingSmartActivatorExtraBizBundle'
+ }

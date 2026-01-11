@@ -1,0 +1,22 @@
+{
+  "colors": {
+    "themeColor": "#FF5A28",
+    "backgroundColor": "#F8F8F8",
+    "warningColor": "#FF4444",
+    "tipsColor": "#00CC99",
+    "guideColor": "#1989FA",
+    "navigationBarColor": "#FFFFFF",
+    "tabBarSelectedColor": "#FF5A28",
+    "alertMaskAlpha": 0.4
+  },
+  "blackColors": {
+    "themeColor": "#FF5A28",
+    "backgroundColor": "#000000",
+    "warningColor": "#FF4444",
+    "tipsColor": "#2DDA86",
+    "guideColor": "#1989FA",
+    "navigationBarColor": "#1A1A1A",
+    "tabBarSelectedColor": "#FF5A28",
+    "alertMaskAlpha": 0.7
+  }
+}

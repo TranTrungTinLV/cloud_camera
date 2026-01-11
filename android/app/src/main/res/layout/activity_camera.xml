@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+android:layout_width="match_parent"
+android:layout_height="match_parent">
+
+<com.thingclips.smart.camera.middleware.widget.ThingCameraView
+    android:id="@+id/camera_video_view"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent" />
+
+    <ImageView
+        android:id="@+id/logo_overlay"
+        android:layout_width="@dimen/wh_28"
+        android:layout_height="@dimen/wh_28"
+        android:layout_margin="10dp"
+        android:layout_gravity="bottom|end"
+        android:src="@drawable/logo" />
+</FrameLayout>

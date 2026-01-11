@@ -1,0 +1,86 @@
+Cập nhật Bluetooth LE Features theo Tuya SDK
+Tổng quan
+Bổ sung đầy đủ các tính năng Bluetooth LE theo tài liệu Tuya SDK để đảm bảo:
+
+Permissions đầy đủ cho Android 12+
+Hiển thị tên và icon thiết bị khi scan
+Hỗ trợ Pure BLE pairing (không cần WiFi)
+Device connection management
+Chi tiết lỗi khi pairing thất bại
+Proposed Changes
+Android Native Layer
+[MODIFY]
+AndroidManifest.xml
+Thêm permissions thiếu:
+BLUETOOTH_CONNECT - Bắt buộc cho Android 12+
+BLUETOOTH_ADMIN - Cho Android 11 trở xuống
+ACCESS_FINE_LOCATION - Cho BLE scanning
+ACCESS_COARSE_LOCATION - Cho Android 11 trở xuống
+[NEW]
+TuyaBluetoothService.kt
+Service toàn diện quản lý Bluetooth với các tính năng:
+
+getDeviceInfo() - Lấy tên và icon từ cloud
+startPureBleActivator() - Pairing thiết bị BLE thuần
+connectBleDevice() - Kết nối thiết bị offline
+disconnectBleDevice() - Ngắt kết nối
+isBleLocalOnline() - Kiểm tra trạng thái online
+startComboActivatorWithDetails() - Pairing combo với chi tiết lỗi
+[MODIFY]
+MainActivity.kt
+Thêm method handlers cho channel tuya_bluetooth_scanner:
+
+getDeviceInfo - Gọi getActivatorDeviceInfo
+startPureBleActivator - Pairing BLE thuần
+connectDevice
+ - Kết nối thiết bị
+disconnectDevice - Ngắt kết nối
+isDeviceOnline - Kiểm tra online status
+Flutter Data Layer
+[MODIFY]
+ble_device.dart
+Thêm fields mới:
+
+final String? name;          // Tên thiết bị từ cloud
+final String? iconUrl;       // URL icon từ cloud
+final bool isOnline;         // Trạng thái online
+final bool isPureBle;        // True nếu là thiết bị BLE thuần
+[MODIFY]
+ble_device_datasource.dart
+Thêm methods:
+
+Future<Map<String, dynamic>> getDeviceInfo(String productId, String uuid, String? mac);
+Future<void> connectPureBleDevice(Map<String, dynamic> params);
+Future<void> connectDevice(String devId);
+Future<void> disconnectDevice(String devId);
+Future<bool> isDeviceOnline(String devId);
+[MODIFY]
+ble_device_bloc.dart
+Thêm events:
+
+GetDeviceInfoEvent - Lấy thông tin thiết bị
+ConnectDeviceEvent - Kết nối thiết bị
+DisconnectDeviceEvent - Ngắt kết nối
+Thêm states:
+
+BleDeviceInfoLoaded - Có thông tin thiết bị
+Flutter Presentation Layer
+[MODIFY] UI hiển thị device trong scan list
+Cập nhật để hiển thị:
+
+Icon thiết bị từ cloud
+Tên thiết bị thay vì "Unknown"
+Badge cho loại thiết bị (BLE/Combo)
+Verification Plan
+Automated Tests
+# Build Android
+cd android && ./gradlew assembleDebug
+# Flutter analyze
+flutter analyze lib/src/features/add_device_camera/
+Manual Verification
+Mở app trên thiết bị Android 12+
+Vào màn hình Add Device
+Scan BLE devices
+Verify: Tên và icon hiển thị đúng
+Pair một thiết bị combo
+Verify: Chi tiết lỗi hiển thị nếu sai password WiFi

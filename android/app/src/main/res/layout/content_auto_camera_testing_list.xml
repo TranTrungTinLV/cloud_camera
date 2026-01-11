@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_below="@+id/action_bar_layout"
+    app:layout_behavior="com.google.android.material.appbar.AppBarLayout$ScrollingViewBehavior"
+    tools:context=".activity.AutoCameraTestingProgramsActivity"
+    tools:showIn="@layout/activity_auto_camera_testing_list">
+
+    <LinearLayout
+        android:id="@+id/auto_test_programs_null_layout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="300dp"
+            android:layout_height="wrap_content"
+            android:textColor="@color/gray"
+            android:gravity="center"
+            android:textSize="12sp"
+            android:text="@string/camera_auto_no_data" />
+
+        <Button
+            android:id="@+id/auto_test_create_new_case_btn"
+            android:layout_width="150dp"
+            android:layout_height="wrap_content"
+            android:text="create new"
+            android:gravity="center"
+            android:textSize="12sp"
+            android:textColor="@color/white"
+            android:background="@drawable/camera_test_btn3_bg"
+            android:layout_marginTop="20dp" />
+
+
+    </LinearLayout>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/auto_test_programs_rv"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="gone"/>
+</FrameLayout>
